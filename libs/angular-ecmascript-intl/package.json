@@ -47,10 +47,10 @@
     "@vitest/browser-playwright": "catalog:angular21",
     "@vitest/coverage-v8": "catalog:angular21",
     "cpy-cli": "catalog:",
-    "dayjs": "catalog:",
     "ng-packagr": "catalog:angular21",
     "playwright": "catalog:",
     "rxjs": "catalog:",
+    "temporal-spec": "catalog:",
     "typescript": "catalog:angular21",
     "vitest": "catalog:angular21",
     "zone.js": "catalog:"
