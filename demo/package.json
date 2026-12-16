@@ -3,7 +3,8 @@
   "private": true,
   "scripts": {
     "build": "cpy ../README.md . && ng build",
-    "start": "ng serve"
+    "start": "ng serve",
+    "test": "node test-library.mjs"
   },
   "dependencies": {
     "@angular/cdk": "catalog:",
@@ -24,7 +25,13 @@
     "@angular/build": "catalog:",
     "@angular/cli": "catalog:",
     "@angular/compiler-cli": "catalog:",
+    "@vitest/browser-playwright": "catalog:",
+    "@vitest/coverage-v8": "catalog:",
     "cpy-cli": "catalog:",
-    "typescript": "catalog:"
+    "dayjs": "catalog:",
+    "playwright": "catalog:",
+    "typescript": "catalog:",
+    "vitest": "catalog:",
+    "zone.js": "catalog:"
   }
 }
