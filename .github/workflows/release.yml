@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Version increment (patch, minor, major) or exact stable version (e.g. 7.1.0)'
+        description: 'Version increment (patch, minor, major) or exact stable version (e.g. 7.2.0)'
         required: true
         default: patch
         type: string
@@ -22,20 +22,19 @@ jobs:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
-    env:
-      VERSION: ${{ inputs.version }}
-
     steps:
-      - name: Validate release input
-        run: |
-          if ! [[ "$VERSION" =~ ^(patch|minor|major|(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*))$ ]]; then
-            echo "::error::Choose patch, minor, major or an exact stable version."
-            exit 1
-          fi
-
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           fetch-depth: 0
+          persist-credentials: false
+
+      - name: Resolve version from the latest stable tag
+        env:
+          REQUESTED: ${{ inputs.version }}
+        run: |
+          version=$(bash .github/scripts/next-version.sh "$REQUESTED")
+          echo "Releasing v$version from $GITHUB_SHA"
+          echo "VERSION=$version" >> "$GITHUB_ENV"
 
       - name: Install pnpm and Node.js
         uses: pnpm/setup@731dfb6463bbd11c11fd0ee11fe00ed0e36d48a1 # v3
@@ -49,14 +48,38 @@ jobs:
           pnpm --filter angular-ecmascript-intl exec playwright install --with-deps chromium
           pnpm test
 
-      - name: Check main and configure Git
-        run: |
-          git fetch origin main
-          test "$(git rev-parse HEAD)" = "$(git rev-parse FETCH_HEAD)"
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Build Angular 21 package
+        run: pnpm --filter angular-ecmascript-intl build
 
-      - name: Publish to npm and create the GitHub release
-        run: pnpm run release "$VERSION" --ci
+      - name: Version and pack the build output
+        working-directory: dist/angular-ecmascript-intl
+        run: |
+          npm pkg set "version=$VERSION" --workspaces=false
+          jq -e --arg version "$VERSION" \
+            '.name == "angular-ecmascript-intl" and .version == $version' package.json
+          npm pack --json --pack-destination "$RUNNER_TEMP" > "$RUNNER_TEMP/pack.json"
+          git diff --exit-code HEAD
+
+      - name: Publish to npm with provenance
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          test "$(gh api "repos/$GITHUB_REPOSITORY/commits/main" --jq .sha)" = "$GITHUB_SHA"
+          package=angular-ecmascript-intl
+          tarball=$(jq -r '.[0].filename' "$RUNNER_TEMP/pack.json")
+          # Retry a failed GitHub release only if npm has exactly this build.
+          versions=$(npm view "$package" versions --json)
+          if jq -e --arg version "$VERSION" 'index($version) != null' <<< "$versions"; then
+            published=$(npm view "$package@$VERSION" dist.integrity)
+            test "$published" = "$(jq -r '.[0].integrity' "$RUNNER_TEMP/pack.json")"
+            echo "Identical package already published."
+          else
+            npm publish "$RUNNER_TEMP/$tarball" --access public --provenance
+          fi
+
+      - name: Create tag and GitHub release at the selected commit
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "v$VERSION" --target "$GITHUB_SHA" \
+            --title "Release v$VERSION" --generate-notes

@@ -7,20 +7,17 @@
     "start": "pnpm --filter angular-ecmascript-intl build && pnpm --filter demo start",
     "test": "pnpm -r test",
     "lint": "oxlint . && eslint . --ext .html",
-    "release": "pnpm --dir libs/angular-ecmascript-intl exec release-it",
     "format": "oxfmt",
     "format-check": "oxfmt --check"
   },
   "dependencies": {},
   "devDependencies": {
     "@angular/core": "catalog:",
-    "@release-it/conventional-changelog": "catalog:",
     "@types/node": "catalog:",
     "angular-eslint": "catalog:",
     "eslint": "catalog:",
     "oxfmt": "catalog:",
     "oxlint": "catalog:",
-    "release-it": "catalog:",
     "rxjs": "catalog:",
     "typescript": "catalog:",
     "typescript-eslint": "catalog:"

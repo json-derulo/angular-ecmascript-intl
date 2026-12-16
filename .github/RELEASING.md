@@ -1,40 +1,39 @@
 # Releasing angular-ecmascript-intl
 
+Stable Git tags (`vX.Y.Z`) determine the version. The library source manifest
+uses `0.0.0` for local builds. Only the package under `dist/angular-ecmascript-intl`
+gets the release version. Releases create no commits or pull requests.
+
 ## One-time setup
 
-In the [npm package settings](https://www.npmjs.com/package/angular-ecmascript-intl/access),
-configure a [trusted publisher](https://docs.npmjs.com/trusted-publishers/)
-for GitHub Actions. Use owner `json-derulo`, repository
-`angular-ecmascript-intl`, and workflow filename `release.yml`. Leave the
-environment blank. The workflow uses OIDC and needs no npm token.
+Configure [npm trusted publishing](https://docs.npmjs.com/trusted-publishers/)
+for GitHub Actions, repository `json-derulo/angular-ecmascript-intl` and
+workflow `release.yml`. Leave the environment blank and enable **npm publish**.
+Staging permission alone does not allow direct publication. The workflow
+uses OIDC and needs no npm token. Allow GitHub Actions to create `v*` tags
+and GitHub releases. Keep branch protection on `main`.
 
-The repository must allow GitHub Actions to push the release commit to
-`main`, create `v*` tags and publish GitHub releases. Check branch and tag
-rules before the first run.
+## Publish
 
-## Publish a stable version
-
-1. Check that the changes you want are on `main` and CI is green.
+1. Check that CI is green and the intended commit is at the tip of `main`.
+   To preview a version locally with all tags fetched, run
+   `bash .github/scripts/next-version.sh minor` on that commit.
 2. Open [Actions → Release](https://github.com/json-derulo/angular-ecmascript-intl/actions/workflows/release.yml)
    and select **Run workflow** on `main`.
-3. Enter `patch`, `minor`, `major` or a higher stable version such as `7.1.0`.
-   Running the workflow publishes the package without a second prompt.
+3. Choose `patch`, `minor`, `major` or a higher stable version such as `7.2.0`.
+   **Running the workflow publishes without another prompt.**
 
-The workflow checks formatting and lint, runs the Chromium tests for both
-Angular versions and bumps `libs/angular-ecmascript-intl/package.json`.
-It builds the Angular 21 package in `dist/angular-ecmascript-intl` for
-compatibility with both Angular versions. It publishes to npm with provenance,
-pushes the release commit and annotated tag together, and creates a GitHub
-release. The Angular changelog preset uses conventional commit titles such
-as `feat:`, `fix:` and `perf:` and breaking change notes. Check the release
-notes for changes with other commit titles.
+The workflow checks lint, formatting and Chromium tests for both Angular
+versions, builds the Angular 21 package, and publishes to npm with provenance.
+GitHub creates the tag at the selected commit and generates the
+[release notes](https://github.com/json-derulo/angular-ecmascript-intl/releases)
+from merged pull requests. Edit the notes on GitHub if needed.
 
-## Preview locally
+## Recovery
 
-On a clean, up-to-date `main` with dependencies installed, run
-`pnpm run release minor --ci --dry-run --no-github.release --no-npm.publish --no-git.push`.
-This previews the version and changelog without building or publishing.
-
-If a run fails after publishing, check npm, the remote tag and GitHub Releases
-before retrying. An npm version cannot be published twice. Recover missing
-Git or GitHub release steps for the same version separately.
+If npm succeeds but GitHub release creation fails, rerun the same job while
+the commit is still the tip of `main` and the tag is absent. The workflow
+skips publication only when the tarball matches npm's integrity hash.
+If the branch has advanced or the tag already exists, verify the published
+package and create the missing GitHub release at the original workflow SHA.
+Never move a published tag or reuse a version for different contents.
