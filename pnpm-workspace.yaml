@@ -44,19 +44,19 @@ catalog:
   vitest: '5.1.2'
   zone.js: '0.16.4'
 
-# Compile the published package with the oldest supported Angular version.
+# Compile the published package with the oldest supported Angular major.
 catalogs:
   angular21:
-    '@angular/build': '21.0.0'
-    '@angular/cli': '21.0.0'
-    '@angular/common': '21.0.0'
-    '@angular/compiler': '21.0.0'
-    '@angular/compiler-cli': '21.0.0'
-    '@angular/core': '21.0.0'
-    '@angular/platform-browser': '21.0.0'
+    '@angular/build': '21.2.33'
+    '@angular/cli': '21.2.33'
+    '@angular/common': '21.2.27'
+    '@angular/compiler': '21.2.27'
+    '@angular/compiler-cli': '21.2.27'
+    '@angular/core': '21.2.27'
+    '@angular/platform-browser': '21.2.27'
     '@vitest/browser-playwright': '4.1.12'
     '@vitest/coverage-v8': '4.1.12'
-    ng-packagr: '21.0.0'
+    ng-packagr: '21.2.7'
     typescript: '5.9.3'
     vitest: '4.1.12'
 
