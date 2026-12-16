@@ -47,6 +47,7 @@ jobs:
         run: pnpm lint
 
   test-chrome:
+    name: Library tests (Chromium, Angular ${{ matrix.angular }})
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
@@ -85,6 +86,7 @@ jobs:
           CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
 
   test-firefox:
+    name: Library tests (Firefox, Angular ${{ matrix.angular }})
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
@@ -117,6 +119,7 @@ jobs:
         run: pnpm --filter ${{ matrix.package }} test --browsers=firefoxHeadless --no-coverage
 
   test-safari:
+    name: Library tests (WebKit, Angular ${{ matrix.angular }})
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
