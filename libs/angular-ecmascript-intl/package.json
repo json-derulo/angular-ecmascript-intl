@@ -34,26 +34,28 @@
     "test": "ng test"
   },
   "dependencies": {
-    "tslib": "catalog:"
+    "tslib": "^2.9.1"
   },
   "devDependencies": {
-    "@angular/build": "catalog:",
-    "@angular/cli": "catalog:",
-    "@angular/common": "catalog:",
-    "@angular/compiler": "catalog:",
-    "@angular/core": "catalog:",
-    "@angular/platform-browser": "catalog:",
-    "@vitest/browser-playwright": "catalog:",
-    "@vitest/coverage-v8": "catalog:",
+    "@angular/build": "catalog:angular21",
+    "@angular/cli": "catalog:angular21",
+    "@angular/common": "catalog:angular21",
+    "@angular/compiler": "catalog:angular21",
+    "@angular/compiler-cli": "catalog:angular21",
+    "@angular/core": "catalog:angular21",
+    "@angular/platform-browser": "catalog:angular21",
+    "@vitest/browser-playwright": "catalog:angular21",
+    "@vitest/coverage-v8": "catalog:angular21",
     "cpy-cli": "catalog:",
     "dayjs": "catalog:",
-    "ng-packagr": "catalog:",
+    "ng-packagr": "catalog:angular21",
     "playwright": "catalog:",
     "rxjs": "catalog:",
-    "vitest": "catalog:",
+    "typescript": "catalog:angular21",
+    "vitest": "catalog:angular21",
     "zone.js": "catalog:"
   },
   "peerDependencies": {
-    "@angular/core": ">=22"
+    "@angular/core": "^21.0.0 || ^22.0.0"
   }
 }

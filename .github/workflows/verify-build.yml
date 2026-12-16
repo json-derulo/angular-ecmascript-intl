@@ -23,7 +23,7 @@ jobs:
         with:
           cache: true
 
-      - name: build
+      - name: Build the library and Angular 22 demo
         run: pnpm build
 
   lint:
@@ -67,7 +67,7 @@ jobs:
       - name: Install Playwright Browsers
         run: pnpm --filter ./libs/* exec playwright install chromium
 
-      - name: test
+      - name: Test with Angular 21
         run: pnpm test
 
       - name: Upload coverage reports to Codecov
@@ -96,7 +96,7 @@ jobs:
       - name: Install Playwright Browsers
         run: pnpm --filter ./libs/* exec playwright install firefox
 
-      - name: test
+      - name: Test with Angular 21
         run: pnpm test --browsers=firefoxHeadless --no-coverage
 
   test-safari:
@@ -120,7 +120,7 @@ jobs:
       - name: Install Playwright Browsers
         run: pnpm --filter ./libs/* exec playwright install webkit --with-deps
 
-      - name: test
+      - name: Test with Angular 21
         run: pnpm test --browsers=webkitHeadless --no-coverage
 
   format-check:
