@@ -9,6 +9,40 @@ describe('DatePipe', () => {
 
   beforeEach(() => TestBed.resetTestingModule());
 
+  it('reads injected defaults only for valid dates and catches getter errors', () => {
+    const error = new Error('Settings unavailable');
+    const readTimeZone = vi.fn(() => {
+      throw error;
+    });
+    TestBed.configureTestingModule({
+      providers: [
+        {
+          provide: INTL_DATE_PIPE_DEFAULT_OPTIONS,
+          useValue: {
+            get timeZone() {
+              return readTimeZone();
+            },
+          },
+        },
+      ],
+    });
+    const pipe = TestBed.runInInjectionContext(() => new IntlDatePipe());
+    expect(pipe.transform(null)).toBeNull();
+    expect(pipe.transform('invalid')).toBeNull();
+    expect(readTimeZone).not.toHaveBeenCalled();
+
+    const log = vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    try {
+      expect(pipe.transform(0)).toBeNull();
+      expect(log).toHaveBeenCalledWith(
+        'Error while transforming the date',
+        error,
+      );
+    } finally {
+      log.mockRestore();
+    }
+  });
+
   describe('date parsing', () => {
     beforeEach(() => {
       TestBed.runInInjectionContext(() => {
