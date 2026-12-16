@@ -23,8 +23,11 @@ jobs:
         with:
           cache: true
 
-      - name: Build the library and Angular 22 demo
+      - name: Build the Angular 21 package and Angular 22 demo
         run: pnpm build
+
+      - name: Build the library with the Angular 22 builder
+        run: pnpm --filter demo build:library
 
   lint:
     runs-on: ubuntu-latest

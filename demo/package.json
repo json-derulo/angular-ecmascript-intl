@@ -3,8 +3,9 @@
   "private": true,
   "scripts": {
     "build": "cpy ../README.md . && ng build",
+    "build:library": "node run-library.mjs build",
     "start": "ng serve",
-    "test": "node test-library.mjs"
+    "test": "node run-library.mjs test"
   },
   "dependencies": {
     "@angular/cdk": "catalog:",
