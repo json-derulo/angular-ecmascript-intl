@@ -24,7 +24,6 @@ catalog:
   '@angular/material': '22.3.3'
   '@angular/platform-browser': '22.3.3'
   '@angular/router': '22.3.3'
-  '@release-it/conventional-changelog': '12.0.2'
   '@types/node': '26.6.12'
   '@vitest/browser-playwright': '5.1.2'
   '@vitest/coverage-v8': '5.1.2'
@@ -37,7 +36,6 @@ catalog:
   oxlint: '1.97.0'
   playwright: '1.66.0'
   prismjs: '1.30.0'
-  release-it: '21.2.0'
   rxjs: '7.8.2'
   # Browser tests use native Temporal. TypeScript 5.9 (Angular 21) lacks its declarations.
   # Replace temporal-spec with ESNext.Temporal once both test suites use TypeScript 6.

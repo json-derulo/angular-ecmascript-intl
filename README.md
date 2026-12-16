@@ -4,7 +4,7 @@
 
 Format dates, numbers, display names, lists, and durations with the JavaScript
 `Intl` APIs. Use Angular pipes in templates or call the same formatters from
-TypeScript. [Live demo](https://json-derulo.github.io/angular-ecmascript-intl/)
+TypeScript. [Live demo](https://json-derulo.github.io/angular-ecmascript-intl/) · [Release notes](https://github.com/json-derulo/angular-ecmascript-intl/releases)
 
 ## Installation
 

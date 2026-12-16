@@ -1,6 +1,6 @@
 {
   "name": "angular-ecmascript-intl",
-  "version": "7.0.0",
+  "version": "0.0.0",
   "description": "Contains Angular pipes to transform internationalization data using Intl.* browser APIs",
   "keywords": [
     "angular",
@@ -25,7 +25,8 @@
     "url": "https://github.com/json-derulo"
   },
   "repository": {
-    "url": "https://github.com/json-derulo/angular-ecmascript-intl"
+    "type": "git",
+    "url": "git+https://github.com/json-derulo/angular-ecmascript-intl.git"
   },
   "funding": "https://github.com/sponsors/json-derulo",
   "sideEffects": false,
