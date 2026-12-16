@@ -70,11 +70,7 @@ export class IntlDurationPipe implements PipeTransform {
     value: Intl.Duration | null | undefined,
     options?: IntlDurationPipeOptions,
   ): string | null {
-    return intlFormatDuration(value, {
-      ...this.defaultOptions,
-      ...options,
-      locale: options?.locale ?? this.locale ?? undefined,
-    });
+    return formatDuration(value, options, this.defaultOptions, this.locale);
   }
 }
 
@@ -89,6 +85,15 @@ export function intlFormatDuration(
   value: Intl.Duration | null | undefined,
   options?: IntlFormatOptions<IntlDurationPipeOptions>,
 ): string | null {
+  return formatDuration(value, options);
+}
+
+function formatDuration(
+  value: Intl.Duration | null | undefined,
+  options?: IntlFormatOptions<IntlDurationPipeOptions>,
+  defaults?: Omit<IntlDurationPipeOptions, 'locale'> | null,
+  defaultLocale?: string | string[] | null,
+): string | null {
   if (!value) {
     return null;
   }
@@ -96,7 +101,10 @@ export function intlFormatDuration(
   const { locale, ...intlOptions } = options ?? {};
 
   try {
-    return new Intl.DurationFormat(locale, intlOptions).format(value);
+    return new Intl.DurationFormat(locale ?? defaultLocale ?? undefined, {
+      ...defaults,
+      ...intlOptions,
+    }).format(value);
   } catch (e) {
     console.error('Error while transforming the duration value', e);
     return null;

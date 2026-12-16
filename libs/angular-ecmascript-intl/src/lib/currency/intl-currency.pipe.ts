@@ -26,11 +26,13 @@ export class IntlCurrencyPipe implements PipeTransform {
     currency: string,
     options?: IntlCurrencyPipeOptions,
   ): string | null {
-    return intlFormatCurrency(value, currency, {
-      ...this.defaultOptions,
-      ...options,
-      locale: options?.locale ?? this.locale ?? undefined,
-    });
+    return formatCurrency(
+      value,
+      currency,
+      options,
+      this.defaultOptions,
+      this.locale,
+    );
   }
 }
 
@@ -40,12 +42,23 @@ export class IntlCurrencyPipe implements PipeTransform {
  * @param value An amount as a number or numeric string.
  * @param currency An ISO 4217 currency code such as `USD`.
  * @param options Formatting options. The locale defaults to the runtime locale.
- * @returns The formatted value, or `null` if the input is absent or cannot be formatted.
+ * @returns The formatted value, or `null` for absent input, an empty string, or an Intl formatting error.
+ * @throws If a nonempty string cannot be parsed as a number.
  */
 export function intlFormatCurrency(
   value: number | string | null | undefined,
   currency: string,
   options?: IntlFormatOptions<IntlCurrencyPipeOptions>,
+): string | null {
+  return formatCurrency(value, currency, options);
+}
+
+function formatCurrency(
+  value: number | string | null | undefined,
+  currency: string,
+  options?: IntlFormatOptions<IntlCurrencyPipeOptions>,
+  defaults?: Omit<IntlCurrencyPipeOptions, 'locale'> | null,
+  defaultLocale?: string | string[] | null,
 ): string | null {
   if (typeof value !== 'number' && !value) {
     return null;
@@ -56,7 +69,8 @@ export function intlFormatCurrency(
   const { locale, ...intlOptions } = options ?? {};
 
   try {
-    return new Intl.NumberFormat(locale, {
+    return new Intl.NumberFormat(locale ?? defaultLocale ?? undefined, {
+      ...defaults,
       ...intlOptions,
       currency,
       style: 'currency',

@@ -20,11 +20,7 @@ export class IntlLanguagePipe implements PipeTransform {
     value: string | null | undefined,
     options?: IntlLanguagePipeOptions,
   ): string | null {
-    return intlFormatLanguage(value, {
-      ...this.defaultOptions,
-      ...options,
-      locale: options?.locale ?? this.locale ?? undefined,
-    });
+    return formatLanguage(value, options, this.defaultOptions, this.locale);
   }
 }
 
@@ -39,6 +35,15 @@ export function intlFormatLanguage(
   value: string | null | undefined,
   options?: IntlFormatOptions<IntlLanguagePipeOptions>,
 ): string | null {
+  return formatLanguage(value, options);
+}
+
+function formatLanguage(
+  value: string | null | undefined,
+  options?: IntlFormatOptions<IntlLanguagePipeOptions>,
+  defaults?: Omit<IntlLanguagePipeOptions, 'locale'> | null,
+  defaultLocale?: string | string[] | null,
+): string | null {
   if (!value) {
     return null;
   }
@@ -47,7 +52,8 @@ export function intlFormatLanguage(
 
   try {
     return (
-      new Intl.DisplayNames(locale, {
+      new Intl.DisplayNames(locale ?? defaultLocale ?? undefined, {
+        ...defaults,
         ...intlOptions,
         type: 'language',
       }).of(value) ?? null

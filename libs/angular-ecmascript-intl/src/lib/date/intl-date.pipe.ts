@@ -20,11 +20,7 @@ export class IntlDatePipe implements PipeTransform {
     value: string | number | Date | null | undefined,
     options?: IntlDatePipeOptions,
   ): string | null {
-    return intlFormatDate(value, {
-      ...this.defaultOptions,
-      ...options,
-      locale: options?.locale ?? this.locale ?? undefined,
-    });
+    return formatDate(value, options, this.defaultOptions, this.locale);
   }
 }
 
@@ -39,6 +35,15 @@ export function intlFormatDate(
   value: string | number | Date | null | undefined,
   options?: IntlFormatOptions<IntlDatePipeOptions>,
 ): string | null {
+  return formatDate(value, options);
+}
+
+function formatDate(
+  value: string | number | Date | null | undefined,
+  options?: IntlFormatOptions<IntlDatePipeOptions>,
+  defaults?: Omit<IntlDatePipeOptions, 'locale'> | null,
+  defaultLocale?: string | string[] | null,
+): string | null {
   if (typeof value !== 'number' && !value) {
     return null;
   }
@@ -51,7 +56,10 @@ export function intlFormatDate(
   const { locale, ...intlOptions } = options ?? {};
 
   try {
-    return new Intl.DateTimeFormat(locale, intlOptions).format(date);
+    return new Intl.DateTimeFormat(locale ?? defaultLocale ?? undefined, {
+      ...defaults,
+      ...intlOptions,
+    }).format(date);
   } catch (e) {
     console.error('Error while transforming the date', e);
     return null;

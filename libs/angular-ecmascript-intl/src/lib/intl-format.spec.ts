@@ -48,6 +48,15 @@ describe('standalone Intl formatters', () => {
     },
   );
 
+  it.each([
+    ['currency', () => intlFormatCurrency('N/A', 'USD')],
+    ['decimal', () => intlFormatDecimal('N/A')],
+    ['percent', () => intlFormatPercent('N/A')],
+    ['unit', () => intlFormatUnit('N/A', 'meter')],
+  ] as const)('rejects nonnumeric %s input', (_name, format) => {
+    expect(format).toThrow('N/A is not a number!');
+  });
+
   it('formats relative time without starting a refresh timer', () => {
     vi.useFakeTimers();
     try {

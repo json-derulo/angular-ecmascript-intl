@@ -36,8 +36,12 @@ export class PriceComponent {
 
 ## TypeScript formatters
 
-Import an `intlFormat*` function and call it directly, including outside an
-Angular injection context. The [formatting reference](#formatting-reference)
+In an Angular application, you can call an `intlFormat*` function without an
+Angular injection context. The Angular CLI runs the Angular linker on
+the package during the build. Importing the package directly in
+plain Node.js without Angular compilation is unsupported.
+
+The [formatting reference](#formatting-reference)
 lists the pipe and function for each format.
 
 ```typescript
@@ -135,7 +139,9 @@ Pass a `Date`, a string accepted by `new Date()`, or a Unix timestamp in
 
 `{{ value | intlDecimal : options }}`
 
-Pass a number or numeric string. Decimal, percent, currency, and unit formats
+Pass a number or numeric string. The decimal, percent, currency, and unit
+pipes and functions return `null` for an empty string and throw an error for
+a nonnumeric string such as `N/A`. These formats
 share options such as `notation`, `signDisplay`, and limits on integer,
 fraction, and significant digits. [Intl.NumberFormat options](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/NumberFormat/NumberFormat)
 

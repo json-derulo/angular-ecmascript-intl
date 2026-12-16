@@ -20,11 +20,7 @@ export class IntlListPipe implements PipeTransform {
     value: Iterable<string> | null | undefined,
     options?: IntlListPipeOptions,
   ): string | null {
-    return intlFormatList(value, {
-      ...this.defaultOptions,
-      ...options,
-      locale: options?.locale ?? this.locale ?? undefined,
-    });
+    return formatList(value, options, this.defaultOptions, this.locale);
   }
 }
 
@@ -39,6 +35,15 @@ export function intlFormatList(
   value: Iterable<string> | null | undefined,
   options?: IntlFormatOptions<IntlListPipeOptions>,
 ): string | null {
+  return formatList(value, options);
+}
+
+function formatList(
+  value: Iterable<string> | null | undefined,
+  options?: IntlFormatOptions<IntlListPipeOptions>,
+  defaults?: Omit<IntlListPipeOptions, 'locale'> | null,
+  defaultLocale?: string | string[] | null,
+): string | null {
   if (!value) {
     return null;
   }
@@ -46,7 +51,10 @@ export function intlFormatList(
   const { locale, ...intlOptions } = options ?? {};
 
   try {
-    return new Intl.ListFormat(locale, intlOptions).format(value);
+    return new Intl.ListFormat(locale ?? defaultLocale ?? undefined, {
+      ...defaults,
+      ...intlOptions,
+    }).format(value);
   } catch (e) {
     console.error('Error while transforming the list', e);
     return null;

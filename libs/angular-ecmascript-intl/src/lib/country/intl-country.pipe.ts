@@ -23,11 +23,7 @@ export class IntlCountryPipe implements PipeTransform {
     value: string | null | undefined,
     options?: IntlCountryPipeOptions,
   ): string | null {
-    return intlFormatCountry(value, {
-      ...this.defaultOptions,
-      ...options,
-      locale: options?.locale ?? this.locale ?? undefined,
-    });
+    return formatCountry(value, options, this.defaultOptions, this.locale);
   }
 }
 
@@ -42,6 +38,15 @@ export function intlFormatCountry(
   value: string | null | undefined,
   options?: IntlFormatOptions<IntlCountryPipeOptions>,
 ): string | null {
+  return formatCountry(value, options);
+}
+
+function formatCountry(
+  value: string | null | undefined,
+  options?: IntlFormatOptions<IntlCountryPipeOptions>,
+  defaults?: Omit<IntlCountryPipeOptions, 'locale'> | null,
+  defaultLocale?: string | string[] | null,
+): string | null {
   if (!value) {
     return null;
   }
@@ -50,7 +55,8 @@ export function intlFormatCountry(
 
   try {
     return (
-      new Intl.DisplayNames(locale, {
+      new Intl.DisplayNames(locale ?? defaultLocale ?? undefined, {
+        ...defaults,
         ...intlOptions,
         type: 'region',
       }).of(value) ?? null
