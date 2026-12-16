@@ -23,7 +23,7 @@ jobs:
         with:
           cache: true
 
-      - name: build
+      - name: Build the library and Angular 22 demo
         run: pnpm build
 
   lint:
@@ -47,8 +47,17 @@ jobs:
         run: pnpm lint
 
   test-chrome:
+    name: Library tests (Chromium, Angular ${{ matrix.angular }})
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - angular: 21
+            package: angular-ecmascript-intl
+          - angular: 22
+            package: demo
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -65,19 +74,29 @@ jobs:
         run: pnpm ci
 
       - name: Install Playwright Browsers
-        run: pnpm --filter ./libs/* exec playwright install chromium
+        run: pnpm --filter ${{ matrix.package }} exec playwright install chromium
 
-      - name: test
-        run: pnpm test
+      - name: Test with Angular ${{ matrix.angular }}
+        run: pnpm --filter ${{ matrix.package }} test
 
       - name: Upload coverage reports to Codecov
+        if: matrix.angular == 21
         uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7
         env:
           CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
 
   test-firefox:
+    name: Library tests (Firefox, Angular ${{ matrix.angular }})
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - angular: 21
+            package: angular-ecmascript-intl
+          - angular: 22
+            package: demo
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -94,14 +113,23 @@ jobs:
         run: pnpm ci
 
       - name: Install Playwright Browsers
-        run: pnpm --filter ./libs/* exec playwright install firefox
+        run: pnpm --filter ${{ matrix.package }} exec playwright install firefox
 
-      - name: test
-        run: pnpm test --browsers=firefoxHeadless --no-coverage
+      - name: Test with Angular ${{ matrix.angular }}
+        run: pnpm --filter ${{ matrix.package }} test --browsers=firefoxHeadless --no-coverage
 
   test-safari:
+    name: Library tests (WebKit, Angular ${{ matrix.angular }})
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - angular: 21
+            package: angular-ecmascript-intl
+          - angular: 22
+            package: demo
     steps:
       - name: Checkout
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
@@ -118,10 +146,10 @@ jobs:
         run: pnpm ci
 
       - name: Install Playwright Browsers
-        run: pnpm --filter ./libs/* exec playwright install webkit --with-deps
+        run: pnpm --filter ${{ matrix.package }} exec playwright install webkit --with-deps
 
-      - name: test
-        run: pnpm test --browsers=webkitHeadless --no-coverage
+      - name: Test with Angular ${{ matrix.angular }}
+        run: pnpm --filter ${{ matrix.package }} test --browsers=webkitHeadless --no-coverage
 
   format-check:
     runs-on: ubuntu-latest
