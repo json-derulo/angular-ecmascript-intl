@@ -29,8 +29,8 @@
     "@vitest/browser-playwright": "catalog:",
     "@vitest/coverage-v8": "catalog:",
     "cpy-cli": "catalog:",
-    "dayjs": "catalog:",
     "playwright": "catalog:",
+    "temporal-spec": "catalog:",
     "typescript": "catalog:",
     "vitest": "catalog:",
     "zone.js": "catalog:"
