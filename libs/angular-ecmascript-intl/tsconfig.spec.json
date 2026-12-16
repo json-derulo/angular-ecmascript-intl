@@ -3,9 +3,6 @@
   "extends": "./tsconfig.json",
   "compilerOptions": {
     "outDir": "./out-tsc/spec",
-    // The tests use native Temporal in the browser, but Angular 21 uses TypeScript 5.9,
-    // which lacks Temporal declarations. Replace temporal-spec with the ESNext.Temporal
-    // lib when the library moves to TypeScript 6.
     "types": ["temporal-spec/global"]
   },
   "include": ["src/**/*.ts"]

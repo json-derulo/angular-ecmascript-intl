@@ -414,6 +414,9 @@ importers:
       playwright:
         specifier: 'catalog:'
         version: 1.66.0
+      temporal-spec:
+        specifier: 'catalog:'
+        version: 1.0.1
       typescript:
         specifier: 'catalog:'
         version: 6.0.3
