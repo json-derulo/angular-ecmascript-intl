@@ -6,4 +6,25 @@
     enabled: true,
   },
   minimumReleaseAge: '3 days',
+  packageRules: [
+    {
+      matchManagers: ['npm'],
+      matchDepTypes: ['pnpm.catalog.angular21'],
+      matchPackageNames: ['@angular/*', 'ng-packagr'],
+      allowedVersions: '21.x',
+      groupName: 'Angular 21 toolchain',
+    },
+    {
+      matchManagers: ['npm'],
+      matchDepTypes: ['pnpm.catalog.angular21'],
+      matchPackageNames: ['typescript'],
+      allowedVersions: '5.9.x',
+    },
+    {
+      matchManagers: ['npm'],
+      matchDepTypes: ['pnpm.catalog.angular21'],
+      matchPackageNames: ['vitest', '@vitest/*'],
+      allowedVersions: '4.x',
+    },
+  ],
 }
