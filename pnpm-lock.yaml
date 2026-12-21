@@ -231,29 +231,29 @@ catalogs:
       specifier: 22.3.2
       version: 22.3.2
     '@angular/common':
-      specifier: 22.3.3
-      version: 22.3.3
+      specifier: 22.3.4
+      version: 22.3.4
     '@angular/compiler':
-      specifier: 22.3.3
-      version: 22.3.3
+      specifier: 22.3.4
+      version: 22.3.4
     '@angular/compiler-cli':
-      specifier: 22.3.3
-      version: 22.3.3
+      specifier: 22.3.4
+      version: 22.3.4
     '@angular/core':
-      specifier: 22.3.3
-      version: 22.3.3
+      specifier: 22.3.4
+      version: 22.3.4
     '@angular/forms':
-      specifier: 22.3.3
-      version: 22.3.3
+      specifier: 22.3.4
+      version: 22.3.4
     '@angular/material':
       specifier: 22.3.4
       version: 22.3.4
     '@angular/platform-browser':
-      specifier: 22.3.3
-      version: 22.3.3
+      specifier: 22.3.4
+      version: 22.3.4
     '@angular/router':
-      specifier: 22.3.3
-      version: 22.3.3
+      specifier: 22.3.4
+      version: 22.3.4
     '@types/node':
       specifier: 26.6.12
       version: 26.6.12
@@ -285,8 +285,8 @@ catalogs:
       specifier: 1.98.0
       version: 1.98.0
     playwright:
-      specifier: 1.66.0
-      version: 1.66.0
+      specifier: 1.66.1
+      version: 1.66.1
     prismjs:
       specifier: 1.30.0
       version: 1.30.0
@@ -325,7 +325,7 @@ importers:
     devDependencies:
       '@angular/core':
         specifier: 'catalog:'
-        version: 22.3.3(@angular/compiler@22.3.3)(rxjs@7.8.2)(zone.js@0.16.4)
+        version: 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)
       '@types/node':
         specifier: 'catalog:'
         version: 26.6.12
@@ -355,34 +355,34 @@ importers:
     dependencies:
       '@angular/cdk':
         specifier: 'catalog:'
-        version: 22.3.4(@angular/common@22.3.3)(@angular/core@22.3.3)(@angular/forms@22.3.3)(@angular/platform-browser@22.3.3)(rxjs@7.8.2)
+        version: 22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)(@angular/forms@22.3.4)(@angular/platform-browser@22.3.4)(rxjs@7.8.2)
       '@angular/common':
         specifier: 'catalog:'
-        version: 22.3.3(@angular/core@22.3.3)(rxjs@7.8.2)
+        version: 22.3.4(@angular/core@22.3.4)(rxjs@7.8.2)
       '@angular/compiler':
         specifier: 'catalog:'
-        version: 22.3.3
+        version: 22.3.4
       '@angular/core':
         specifier: 'catalog:'
-        version: 22.3.3(@angular/compiler@22.3.3)(rxjs@7.8.2)(zone.js@0.16.4)
+        version: 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)
       '@angular/forms':
         specifier: 'catalog:'
-        version: 22.3.3(@angular/common@22.3.3)(@angular/core@22.3.3)(@angular/platform-browser@22.3.3)(rxjs@7.8.2)
+        version: 22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)(@angular/platform-browser@22.3.4)(rxjs@7.8.2)
       '@angular/material':
         specifier: 'catalog:'
-        version: 22.3.4(@angular/cdk@22.3.4)(@angular/common@22.3.3)(@angular/core@22.3.3)(@angular/forms@22.3.3)(@angular/platform-browser@22.3.3)(rxjs@7.8.2)
+        version: 22.3.4(@angular/cdk@22.3.4)(@angular/common@22.3.4)(@angular/core@22.3.4)(@angular/forms@22.3.4)(@angular/platform-browser@22.3.4)(rxjs@7.8.2)
       '@angular/platform-browser':
         specifier: 'catalog:'
-        version: 22.3.3(@angular/common@22.3.3)(@angular/core@22.3.3)
+        version: 22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)
       '@angular/router':
         specifier: 'catalog:'
-        version: 22.3.3(@angular/common@22.3.3)(@angular/core@22.3.3)(@angular/platform-browser@22.3.3)(rxjs@7.8.2)
+        version: 22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)(@angular/platform-browser@22.3.4)(rxjs@7.8.2)
       marked:
         specifier: 'catalog:'
         version: 18.4.2
       ngx-markdown:
         specifier: 'catalog:'
-        version: 22.1.1(@angular/common@22.3.3)(@angular/core@22.3.3)(@angular/platform-browser@22.3.3)(marked@18.4.2)(prismjs@1.30.0)(rxjs@7.8.2)
+        version: 22.1.1(@angular/common@22.3.4)(@angular/core@22.3.4)(@angular/platform-browser@22.3.4)(marked@18.4.2)(prismjs@1.30.0)(rxjs@7.8.2)
       prismjs:
         specifier: 'catalog:'
         version: 1.30.0
@@ -395,16 +395,16 @@ importers:
     devDependencies:
       '@angular/build':
         specifier: 'catalog:'
-        version: 22.3.2(@angular/compiler-cli@22.3.3)(@angular/compiler@22.3.3)(@angular/core@22.3.3)(@angular/platform-browser@22.3.3)(@types/node@26.6.12)(istanbul-lib-instrument@6.0.3)(less@4.9.1)(postcss@8.5.34)(rollup@4.71.0)(supports-color@8.1.1)(tslib@2.9.1)(typescript@6.0.3)(vitest@5.1.2)
+        version: 22.3.2(@angular/compiler-cli@22.3.4)(@angular/compiler@22.3.4)(@angular/core@22.3.4)(@angular/platform-browser@22.3.4)(@types/node@26.6.12)(istanbul-lib-instrument@6.0.3)(less@4.9.1)(postcss@8.5.34)(rollup@4.71.0)(supports-color@8.1.1)(tslib@2.9.1)(typescript@6.0.3)(vitest@5.1.2)
       '@angular/cli':
         specifier: 'catalog:'
         version: 22.3.2(@types/node@26.6.12)(chokidar@6.0.0)
       '@angular/compiler-cli':
         specifier: 'catalog:'
-        version: 22.3.3(@angular/compiler@22.3.3)(typescript@6.0.3)
+        version: 22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3)
       '@vitest/browser-playwright':
         specifier: 'catalog:'
-        version: 5.1.2(playwright@1.66.0)(vite@8.3.8)(vitest@5.1.2)
+        version: 5.1.2(playwright@1.66.1)(vite@8.3.8)(vitest@5.1.2)
       '@vitest/coverage-v8':
         specifier: 'catalog:'
         version: 5.1.2(@vitest/browser@5.1.2)(vitest@5.1.2)
@@ -413,7 +413,7 @@ importers:
         version: 7.0.0
       playwright:
         specifier: 'catalog:'
-        version: 1.66.0
+        version: 1.66.1
       temporal-spec:
         specifier: 'catalog:'
         version: 1.0.1
@@ -456,7 +456,7 @@ importers:
         version: 21.2.27(@angular/common@21.2.27)(@angular/core@21.2.27)
       '@vitest/browser-playwright':
         specifier: catalog:angular21
-        version: 4.1.12(playwright@1.66.0)(vite@8.3.8)(vitest@4.1.12)
+        version: 4.1.12(playwright@1.66.1)(vite@8.3.8)(vitest@4.1.12)
       '@vitest/coverage-v8':
         specifier: catalog:angular21
         version: 4.1.12(@vitest/browser@4.1.12)(vitest@4.1.12)
@@ -468,7 +468,7 @@ importers:
         version: 21.2.7(@angular/compiler-cli@21.2.27)(supports-color@8.1.1)(tslib@2.9.1)(typescript@5.9.3)
       playwright:
         specifier: 'catalog:'
-        version: 1.66.0
+        version: 1.66.1
       rxjs:
         specifier: 'catalog:'
         version: 7.8.2
@@ -766,11 +766,11 @@ packages:
       '@angular/core': 21.2.27
       rxjs: ^6.5.3 || ^7.4.0
 
-  '@angular/common@22.3.3':
-    resolution: {integrity: sha512-MfxzPjvdgEt56hPJQyBHsBZeIF5v8stQTgpLptf000B/6mmt5LVI6R99d46qexEAmdaYCoIX7X4NMY+iZoNtlA==}
+  '@angular/common@22.3.4':
+    resolution: {integrity: sha512-nivKOQs7Pq7uGhhGm06C8lgGxsbHHXocwNoMLnFeQwgMgr32oIvDyHBW06EOA31L1SDnea3a6mRbFWW4wo0n1A==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0.0}
     peerDependencies:
-      '@angular/core': 22.3.3
+      '@angular/core': 22.3.4
       rxjs: ^6.5.3 || ^7.4.0
 
   '@angular/compiler-cli@21.2.27':
@@ -784,12 +784,12 @@ packages:
       typescript:
         optional: true
 
-  '@angular/compiler-cli@22.3.3':
-    resolution: {integrity: sha512-nPZavr03VG1vovF/FecCidIRgLLlu9BkD/4W2gwPwQ/Z+l7kXQaB50SeQICaDcFSOFbhgYT/eR47rmk9VlFu7w==}
+  '@angular/compiler-cli@22.3.4':
+    resolution: {integrity: sha512-XKdPDdLgSh93nMfvn91OdvMppUfsVFjXa+TqYc6a1JWKUfe/wOT3jOBwytBOsIUFXpqdm2AQzaxuuXJgfP/JFQ==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0.0}
     hasBin: true
     peerDependencies:
-      '@angular/compiler': 22.3.3
+      '@angular/compiler': 22.3.4
       typescript: '>=6.0 <6.1'
     peerDependenciesMeta:
       typescript:
@@ -799,8 +799,8 @@ packages:
     resolution: {integrity: sha512-AfKAhErJLk/MF6e0bIehj2xu1r5rQ2K8oyF6/3utoRsb4Ho6yrLxRGhzYTHDle5rDZi8WjG82LMYrrYaXTy1rA==}
     engines: {node: ^20.19.0 || ^22.12.0 || >=24.0.0}
 
-  '@angular/compiler@22.3.3':
-    resolution: {integrity: sha512-pCHuR0XN0wnB3v89LAip/Qvvjcec7XsqX2XadhmxhQhInNzRPrsN72HynciANWnANDBLcaQYPlLrhy/kioJ15A==}
+  '@angular/compiler@22.3.4':
+    resolution: {integrity: sha512-CRW1Ce7HFJzW35JHdK5YDwbvKN8I3sFs8liGN/eAWVqqWr9goCDKGRm6TRtRlmTHWNJhfsjkBhGDKIF9hM8prQ==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0.0}
 
   '@angular/core@21.2.27':
@@ -816,11 +816,11 @@ packages:
       zone.js:
         optional: true
 
-  '@angular/core@22.3.3':
-    resolution: {integrity: sha512-ZjYy8TiFYBS+yXAut9zFMYUj4s5G6Mv3RoWztG+D9Ls8eD/a8wQML+cNLghiHWXOfWRr4nBe/c+U4xRdttTFEw==}
+  '@angular/core@22.3.4':
+    resolution: {integrity: sha512-j6TCDtgMzSEir749yvJocIWK/x+OEPDrdZ2gCTO/NLeMydH35if78ozgUIMMFO6s6HcFFK+i2XbGsfLBORTDjg==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0.0}
     peerDependencies:
-      '@angular/compiler': 22.3.3
+      '@angular/compiler': 22.3.4
       rxjs: ^6.5.3 || ^7.4.0
       zone.js: ~0.15.0 || ~0.16.0
     peerDependenciesMeta:
@@ -829,13 +829,13 @@ packages:
       zone.js:
         optional: true
 
-  '@angular/forms@22.3.3':
-    resolution: {integrity: sha512-tazx+xehMf2jQXex+dl3jOo7yajUvJ0VLTfkI2wiq2+vmI9LEvs4VTlSBL12aGQnXkeazKOSDsnmhxARLbHU0w==}
+  '@angular/forms@22.3.4':
+    resolution: {integrity: sha512-H+PhQ0TL3ElGhiIYeqmOjrflmVSoq+z4NUJizUXWg9p9GIIUWaJS/t2TLcCZvU8o0W1lbvUntoTlp8rrRYjl0g==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0.0}
     peerDependencies:
-      '@angular/common': 22.3.3
-      '@angular/core': 22.3.3
-      '@angular/platform-browser': 22.3.3
+      '@angular/common': 22.3.4
+      '@angular/core': 22.3.4
+      '@angular/platform-browser': 22.3.4
       rxjs: ^6.5.3 || ^7.4.0
 
   '@angular/material@22.3.4':
@@ -859,24 +859,24 @@ packages:
       '@angular/animations':
         optional: true
 
-  '@angular/platform-browser@22.3.3':
-    resolution: {integrity: sha512-JDBPFi8OWIFw6+2F2pe/KD7OG7DvXLS73pt4zO/KjBB31jBDGpIF+7W6L89LfNWtjjeAvyHfvx7c1TbatikMKQ==}
+  '@angular/platform-browser@22.3.4':
+    resolution: {integrity: sha512-TUjE3rK+EgT1CGTRGcRtoQuFoge/SSdqWFUa/eAje4HU7I5bap8GdSaHlDB5ja2TeB/AqcJ/o2+tofAQD588Tw==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0.0}
     peerDependencies:
-      '@angular/animations': 22.3.3
-      '@angular/common': 22.3.3
-      '@angular/core': 22.3.3
+      '@angular/animations': 22.3.4
+      '@angular/common': 22.3.4
+      '@angular/core': 22.3.4
     peerDependenciesMeta:
       '@angular/animations':
         optional: true
 
-  '@angular/router@22.3.3':
-    resolution: {integrity: sha512-hSwL0BH5ooWURKyliALedDzbBGlMxir6xBGZXUGVE63DbuobtvXvpIdgDg27+xqAhKRqc/acL+qCpjDq+FMxlw==}
+  '@angular/router@22.3.4':
+    resolution: {integrity: sha512-lUQV6dlhjk4yuEjraTLYtLl9ts/mMM1B9D/OscEFdajcysGDPC1S1Tme78PmC0kaVo837tKBJjnLmiqjQy/aBg==}
     engines: {node: ^22.22.3 || ^24.15.0 || >=26.0.0}
     peerDependencies:
-      '@angular/common': 22.3.3
-      '@angular/core': 22.3.3
-      '@angular/platform-browser': 22.3.3
+      '@angular/common': 22.3.4
+      '@angular/core': 22.3.4
+      '@angular/platform-browser': 22.3.4
       rxjs: ^6.5.3 || ^7.4.0
 
   '@babel/code-frame@7.29.17':
@@ -4909,13 +4909,13 @@ packages:
     resolution: {integrity: sha512-4peoBq4Wks0riS0z8741NVv+/8IiTvqnZAr8QGgtdifrtpdXbNw/FxRS1l6NFqm4EMzuS0EDqNNx4XGaz8cuyQ==}
     engines: {node: '>=18'}
 
-  playwright-core@1.66.0:
-    resolution: {integrity: sha512-VjAtmvoI0E5oNYeas7l4sVNybr2Q0fW67YLQGdXQgYvG4YV2DivtSDRaKnVuJuRYhqE6lBs/Mbq7B0FELupSjA==}
+  playwright-core@1.66.1:
+    resolution: {integrity: sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==}
     engines: {node: '>=20'}
     hasBin: true
 
-  playwright@1.66.0:
-    resolution: {integrity: sha512-GG19jftmeefQi14e+ovv4xQP+ZSZubqV7ZMcszvP27vE9Ke2SX/RlwmToHvq+IWCTZnidHuEWgdG3j8tqgwTfg==}
+  playwright@1.66.1:
+    resolution: {integrity: sha512-dc9JMi1mUPTn0lNKkxLZQBFbFV3pU2xJjjCKx6mNi20ipII36WjWGsf+Yh/J7HrL5dxl4QtR3G892K/FLabMPw==}
     engines: {node: '>=20'}
     hasBin: true
 
@@ -6101,12 +6101,12 @@ snapshots:
       - tsx
       - yaml
 
-  '@angular/build@22.3.2(@angular/compiler-cli@22.3.3)(@angular/compiler@22.3.3)(@angular/core@22.3.3)(@angular/platform-browser@22.3.3)(@types/node@26.6.12)(istanbul-lib-instrument@6.0.3)(less@4.9.1)(postcss@8.5.34)(rollup@4.71.0)(supports-color@8.1.1)(tslib@2.9.1)(typescript@6.0.3)(vitest@5.1.2)':
+  '@angular/build@22.3.2(@angular/compiler-cli@22.3.4)(@angular/compiler@22.3.4)(@angular/core@22.3.4)(@angular/platform-browser@22.3.4)(@types/node@26.6.12)(istanbul-lib-instrument@6.0.3)(less@4.9.1)(postcss@8.5.34)(rollup@4.71.0)(supports-color@8.1.1)(tslib@2.9.1)(typescript@6.0.3)(vitest@5.1.2)':
     dependencies:
       '@ampproject/remapping': 2.3.0
       '@angular-devkit/architect': 0.2203.2(chokidar@6.0.0)
-      '@angular/compiler': 22.3.3
-      '@angular/compiler-cli': 22.3.3(@angular/compiler@22.3.3)(typescript@6.0.3)
+      '@angular/compiler': 22.3.4
+      '@angular/compiler-cli': 22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3)
       '@babel/core': 8.1.0
       '@inquirer/confirm': 6.4.0(@types/node@26.6.12)
       '@parcel/watcher': 2.6.0
@@ -6136,8 +6136,8 @@ snapshots:
       vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(less@4.9.1)(sass-embedded@1.108.2)(sass@1.109.0)
       xxhash-wasm: 1.1.0
     optionalDependencies:
-      '@angular/core': 22.3.3(@angular/compiler@22.3.3)(rxjs@7.8.2)(zone.js@0.16.4)
-      '@angular/platform-browser': 22.3.3(@angular/common@22.3.3)(@angular/core@22.3.3)
+      '@angular/core': 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)
+      '@angular/platform-browser': 22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)
       '@oxc-parser/binding-wasm32-wasi': 0.158.0
       istanbul-lib-instrument: 6.0.3(supports-color@8.1.1)
       less: 4.9.1(supports-color@8.1.1)
@@ -6163,12 +6163,12 @@ snapshots:
       - vue-tsc
       - yaml
 
-  '@angular/cdk@22.3.4(@angular/common@22.3.3)(@angular/core@22.3.3)(@angular/forms@22.3.3)(@angular/platform-browser@22.3.3)(rxjs@7.8.2)':
+  '@angular/cdk@22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)(@angular/forms@22.3.4)(@angular/platform-browser@22.3.4)(rxjs@7.8.2)':
     dependencies:
-      '@angular/common': 22.3.3(@angular/core@22.3.3)(rxjs@7.8.2)
-      '@angular/core': 22.3.3(@angular/compiler@22.3.3)(rxjs@7.8.2)(zone.js@0.16.4)
-      '@angular/forms': 22.3.3(@angular/common@22.3.3)(@angular/core@22.3.3)(@angular/platform-browser@22.3.3)(rxjs@7.8.2)
-      '@angular/platform-browser': 22.3.3(@angular/common@22.3.3)(@angular/core@22.3.3)
+      '@angular/common': 22.3.4(@angular/core@22.3.4)(rxjs@7.8.2)
+      '@angular/core': 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)
+      '@angular/forms': 22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)(@angular/platform-browser@22.3.4)(rxjs@7.8.2)
+      '@angular/platform-browser': 22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)
       parse5: 8.1.1
       rxjs: 7.8.2
       tslib: 2.9.1
@@ -6225,9 +6225,9 @@ snapshots:
       rxjs: 7.8.2
       tslib: 2.9.1
 
-  '@angular/common@22.3.3(@angular/core@22.3.3)(rxjs@7.8.2)':
+  '@angular/common@22.3.4(@angular/core@22.3.4)(rxjs@7.8.2)':
     dependencies:
-      '@angular/core': 22.3.3(@angular/compiler@22.3.3)(rxjs@7.8.2)(zone.js@0.16.4)
+      '@angular/core': 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)
       rxjs: 7.8.2
       tslib: 2.9.1
 
@@ -6247,9 +6247,9 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@angular/compiler-cli@22.3.3(@angular/compiler@22.3.3)(typescript@6.0.3)':
+  '@angular/compiler-cli@22.3.4(@angular/compiler@22.3.4)(typescript@6.0.3)':
     dependencies:
-      '@angular/compiler': 22.3.3
+      '@angular/compiler': 22.3.4
       '@babel/core': 8.1.0
       '@jridgewell/sourcemap-codec': 1.6.0
       chokidar: 6.0.1
@@ -6265,7 +6265,7 @@ snapshots:
     dependencies:
       tslib: 2.9.1
 
-  '@angular/compiler@22.3.3':
+  '@angular/compiler@22.3.4':
     dependencies:
       tslib: 2.9.1
 
@@ -6277,31 +6277,31 @@ snapshots:
       '@angular/compiler': 21.2.27
       zone.js: 0.16.4
 
-  '@angular/core@22.3.3(@angular/compiler@22.3.3)(rxjs@7.8.2)(zone.js@0.16.4)':
+  '@angular/core@22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)':
     dependencies:
       rxjs: 7.8.2
       tslib: 2.9.1
     optionalDependencies:
-      '@angular/compiler': 22.3.3
+      '@angular/compiler': 22.3.4
       zone.js: 0.16.4
 
-  '@angular/forms@22.3.3(@angular/common@22.3.3)(@angular/core@22.3.3)(@angular/platform-browser@22.3.3)(rxjs@7.8.2)':
+  '@angular/forms@22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)(@angular/platform-browser@22.3.4)(rxjs@7.8.2)':
     dependencies:
-      '@angular/common': 22.3.3(@angular/core@22.3.3)(rxjs@7.8.2)
-      '@angular/core': 22.3.3(@angular/compiler@22.3.3)(rxjs@7.8.2)(zone.js@0.16.4)
-      '@angular/platform-browser': 22.3.3(@angular/common@22.3.3)(@angular/core@22.3.3)
+      '@angular/common': 22.3.4(@angular/core@22.3.4)(rxjs@7.8.2)
+      '@angular/core': 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)
+      '@angular/platform-browser': 22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)
       '@standard-schema/spec': 1.1.0
       rxjs: 7.8.2
       tslib: 2.9.1
       zod: 4.6.7
 
-  '@angular/material@22.3.4(@angular/cdk@22.3.4)(@angular/common@22.3.3)(@angular/core@22.3.3)(@angular/forms@22.3.3)(@angular/platform-browser@22.3.3)(rxjs@7.8.2)':
+  '@angular/material@22.3.4(@angular/cdk@22.3.4)(@angular/common@22.3.4)(@angular/core@22.3.4)(@angular/forms@22.3.4)(@angular/platform-browser@22.3.4)(rxjs@7.8.2)':
     dependencies:
-      '@angular/cdk': 22.3.4(@angular/common@22.3.3)(@angular/core@22.3.3)(@angular/forms@22.3.3)(@angular/platform-browser@22.3.3)(rxjs@7.8.2)
-      '@angular/common': 22.3.3(@angular/core@22.3.3)(rxjs@7.8.2)
-      '@angular/core': 22.3.3(@angular/compiler@22.3.3)(rxjs@7.8.2)(zone.js@0.16.4)
-      '@angular/forms': 22.3.3(@angular/common@22.3.3)(@angular/core@22.3.3)(@angular/platform-browser@22.3.3)(rxjs@7.8.2)
-      '@angular/platform-browser': 22.3.3(@angular/common@22.3.3)(@angular/core@22.3.3)
+      '@angular/cdk': 22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)(@angular/forms@22.3.4)(@angular/platform-browser@22.3.4)(rxjs@7.8.2)
+      '@angular/common': 22.3.4(@angular/core@22.3.4)(rxjs@7.8.2)
+      '@angular/core': 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)
+      '@angular/forms': 22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)(@angular/platform-browser@22.3.4)(rxjs@7.8.2)
+      '@angular/platform-browser': 22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)
       rxjs: 7.8.2
       tslib: 2.9.1
 
@@ -6311,17 +6311,17 @@ snapshots:
       '@angular/core': 21.2.27(@angular/compiler@21.2.27)(rxjs@7.8.2)(zone.js@0.16.4)
       tslib: 2.9.1
 
-  '@angular/platform-browser@22.3.3(@angular/common@22.3.3)(@angular/core@22.3.3)':
+  '@angular/platform-browser@22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)':
     dependencies:
-      '@angular/common': 22.3.3(@angular/core@22.3.3)(rxjs@7.8.2)
-      '@angular/core': 22.3.3(@angular/compiler@22.3.3)(rxjs@7.8.2)(zone.js@0.16.4)
+      '@angular/common': 22.3.4(@angular/core@22.3.4)(rxjs@7.8.2)
+      '@angular/core': 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)
       tslib: 2.9.1
 
-  '@angular/router@22.3.3(@angular/common@22.3.3)(@angular/core@22.3.3)(@angular/platform-browser@22.3.3)(rxjs@7.8.2)':
+  '@angular/router@22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)(@angular/platform-browser@22.3.4)(rxjs@7.8.2)':
     dependencies:
-      '@angular/common': 22.3.3(@angular/core@22.3.3)(rxjs@7.8.2)
-      '@angular/core': 22.3.3(@angular/compiler@22.3.3)(rxjs@7.8.2)(zone.js@0.16.4)
-      '@angular/platform-browser': 22.3.3(@angular/common@22.3.3)(@angular/core@22.3.3)
+      '@angular/common': 22.3.4(@angular/core@22.3.4)(rxjs@7.8.2)
+      '@angular/core': 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)
+      '@angular/platform-browser': 22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)
       rxjs: 7.8.2
       tslib: 2.9.1
 
@@ -8080,11 +8080,11 @@ snapshots:
     dependencies:
       vite: 8.3.8(@types/node@26.6.12)(esbuild@0.28.2)(less@4.9.1)(sass-embedded@1.108.2)(sass@1.109.0)
 
-  '@vitest/browser-playwright@4.1.12(playwright@1.66.0)(vite@8.3.8)(vitest@4.1.12)':
+  '@vitest/browser-playwright@4.1.12(playwright@1.66.1)(vite@8.3.8)(vitest@4.1.12)':
     dependencies:
       '@vitest/browser': 4.1.12(vite@8.3.8)(vitest@4.1.12)
       '@vitest/mocker': 4.1.12(vite@8.3.8)
-      playwright: 1.66.0
+      playwright: 1.66.1
       tinyrainbow: 3.2.1
       vitest: 4.1.12(@types/node@26.6.12)(@vitest/browser-playwright@4.1.12)(@vitest/coverage-v8@4.1.12)(vite@8.3.8)
     transitivePeerDependencies:
@@ -8093,11 +8093,11 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/browser-playwright@5.1.2(playwright@1.66.0)(vite@8.3.8)(vitest@5.1.2)':
+  '@vitest/browser-playwright@5.1.2(playwright@1.66.1)(vite@8.3.8)(vitest@5.1.2)':
     dependencies:
       '@vitest/browser': 5.1.2(vite@8.3.8)(vitest@5.1.2)
       '@vitest/mocker': 5.1.2(vite@8.3.8)
-      playwright: 1.66.0
+      playwright: 1.66.1
       tinyrainbow: 3.2.1
       vitest: 5.1.2(@types/node@26.6.12)(@vitest/browser-playwright@5.1.2)(@vitest/coverage-v8@5.1.2)(@vitest/ui@5.1.2)(vite@8.3.8)
     transitivePeerDependencies:
@@ -9598,11 +9598,11 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ngx-markdown@22.1.1(@angular/common@22.3.3)(@angular/core@22.3.3)(@angular/platform-browser@22.3.3)(marked@18.4.2)(prismjs@1.30.0)(rxjs@7.8.2):
+  ngx-markdown@22.1.1(@angular/common@22.3.4)(@angular/core@22.3.4)(@angular/platform-browser@22.3.4)(marked@18.4.2)(prismjs@1.30.0)(rxjs@7.8.2):
     dependencies:
-      '@angular/common': 22.3.3(@angular/core@22.3.3)(rxjs@7.8.2)
-      '@angular/core': 22.3.3(@angular/compiler@22.3.3)(rxjs@7.8.2)(zone.js@0.16.4)
-      '@angular/platform-browser': 22.3.3(@angular/common@22.3.3)(@angular/core@22.3.3)
+      '@angular/common': 22.3.4(@angular/core@22.3.4)(rxjs@7.8.2)
+      '@angular/core': 22.3.4(@angular/compiler@22.3.4)(rxjs@7.8.2)(zone.js@0.16.4)
+      '@angular/platform-browser': 22.3.4(@angular/common@22.3.4)(@angular/core@22.3.4)
       marked: 18.4.2
       rxjs: 7.8.2
       tslib: 2.9.1
@@ -9929,11 +9929,11 @@ snapshots:
     dependencies:
       find-up-simple: 1.0.1
 
-  playwright-core@1.66.0: {}
+  playwright-core@1.66.1: {}
 
-  playwright@1.66.0:
+  playwright@1.66.1:
     dependencies:
-      playwright-core: 1.66.0
+      playwright-core: 1.66.1
 
   pngjs@7.0.0: {}
 
@@ -10618,7 +10618,7 @@ snapshots:
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@types/node': 26.6.12
-      '@vitest/browser-playwright': 4.1.12(playwright@1.66.0)(vite@8.3.8)(vitest@4.1.12)
+      '@vitest/browser-playwright': 4.1.12(playwright@1.66.1)(vite@8.3.8)(vitest@4.1.12)
       '@vitest/coverage-v8': 4.1.12(@vitest/browser@4.1.12)(vitest@4.1.12)
     transitivePeerDependencies:
       - msw
@@ -10641,7 +10641,7 @@ snapshots:
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.12
-      '@vitest/browser-playwright': 5.1.2(playwright@1.66.0)(vite@8.3.8)(vitest@5.1.2)
+      '@vitest/browser-playwright': 5.1.2(playwright@1.66.1)(vite@8.3.8)(vitest@5.1.2)
       '@vitest/coverage-v8': 5.1.2(@vitest/browser@5.1.2)(vitest@5.1.2)
       '@vitest/ui': 5.1.2(vitest@5.1.2)
     transitivePeerDependencies:
