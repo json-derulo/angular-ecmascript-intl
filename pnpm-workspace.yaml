@@ -49,13 +49,13 @@ catalog:
 # Compile the published package with the oldest supported Angular major.
 catalogs:
   angular21:
-    '@angular/build': '21.2.33'
-    '@angular/cli': '21.2.33'
-    '@angular/common': '21.2.27'
-    '@angular/compiler': '21.2.27'
-    '@angular/compiler-cli': '21.2.27'
-    '@angular/core': '21.2.27'
-    '@angular/platform-browser': '21.2.27'
+    '@angular/build': '21.2.34'
+    '@angular/cli': '21.2.34'
+    '@angular/common': '21.2.28'
+    '@angular/compiler': '21.2.28'
+    '@angular/compiler-cli': '21.2.28'
+    '@angular/core': '21.2.28'
+    '@angular/platform-browser': '21.2.28'
     '@vitest/browser-playwright': '4.1.12'
     '@vitest/coverage-v8': '4.1.12'
     ng-packagr: '21.2.7'
