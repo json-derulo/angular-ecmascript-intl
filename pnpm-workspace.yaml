@@ -65,4 +65,4 @@ catalogs:
 dedupePeers: true
 
 overrides:
-  sass: ^1.99.0 # without this, timeouts may occur in the tests
+  sass: ^2.0.0 # without this, timeouts may occur in the tests
